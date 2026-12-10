@@ -1,22 +1,19 @@
-.env
-.env.*
-!.env.example
-**/.env
-**/.env.*
-!**/.env.example
-
-**/venv/
-**/.venv/
-**/env/
-**/node_modules/
-**/__pycache__/
+# Python
+__pycache__/
 *.py[cod]
+venv/
+.env
 
-**/dist/
-**/dist-ssr/
-*.local
-*.log
+# Node
+node_modules/
+dist/
 
+# Machine Learning
+.ipynb_checkpoints/
+
+# IDE
 .vscode/
-.idea/
+
+# OS
 .DS_Store
+Thumbs.db
