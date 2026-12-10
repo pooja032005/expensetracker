@@ -25,10 +25,18 @@ app.config["JWT_SECRET_KEY"] = os.getenv("JWT_SECRET_KEY")
 app.config["JWT_ACCESS_TOKEN_EXPIRES"] = timedelta(hours=24)
 
 # Enable CORS
-CORS(app, origins=[
+frontend_url = os.getenv("FRONTEND_URL")
+
+allowed_origins = [
     "http://localhost:5173",
     "http://127.0.0.1:5173"
-])
+]
+
+if frontend_url:
+    allowed_origins.append(frontend_url)
+
+CORS(app, origins=allowed_origins)
+
 
 # Initialize JWT
 jwt = JWTManager(app)
