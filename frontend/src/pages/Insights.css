@@ -1,0 +1,391 @@
+
+.insights-page {
+  min-height: 100vh;
+  padding: 30px 5%;
+  background: #f4f6fb;
+  color: #252b50;
+  font-family: Arial, sans-serif;
+}
+
+.insights-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.insights-header h1 {
+  margin: 0 0 8px;
+  font-size: 27px;
+}
+
+.insights-header p,
+.insights-subtitle {
+  color: #858a9c;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.insights-header-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.insights-header-actions button,
+.insights-error button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 15px;
+  border: none;
+  border-radius: 9px;
+  background: #6258d8;
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.insights-welcome {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 25px;
+  margin-bottom: 22px;
+  border-radius: 15px;
+  color: white;
+  background: linear-gradient(120deg, #5146d8, #8174ed);
+}
+
+.insights-welcome h2 {
+  margin: 0 0 8px;
+  font-size: 21px;
+}
+
+.insights-welcome p {
+  margin: 0;
+  opacity: 0.9;
+  font-size: 13px;
+}
+
+.insights-welcome-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  flex-shrink: 0;
+  border-radius: 15px;
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.insights-stat-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 17px;
+  margin-bottom: 22px;
+}
+
+.insights-stat-card,
+.insights-panel {
+  min-width: 0;
+  padding: 22px;
+  border-radius: 14px;
+  background: white;
+  box-shadow: 0 4px 15px rgba(35, 42, 75, 0.05);
+}
+
+.insights-stat-card > svg {
+  margin-bottom: 15px;
+}
+
+.insights-stat-card span {
+  display: block;
+  color: #858a9c;
+  font-size: 13px;
+}
+
+.insights-stat-card h2 {
+  margin: 10px 0 6px;
+  font-size: 23px;
+  overflow-wrap: anywhere;
+}
+
+.insights-stat-card small {
+  color: #9297a8;
+  font-size: 12px;
+}
+
+.insight-purple {
+  color: #6258d8;
+}
+
+.insight-blue {
+  color: #1686d9;
+}
+
+.insight-orange {
+  color: #e28a16;
+}
+
+.insight-green {
+  color: #159b6b;
+}
+
+.insights-content-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-bottom: 22px;
+}
+
+.insights-panel h3 {
+  margin: 0 0 8px;
+  font-size: 18px;
+}
+
+.insights-subtitle {
+  margin: 0 0 18px;
+}
+
+.insights-category-list {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.insights-category-item {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 13px;
+}
+
+.insights-category-item strong {
+  margin-left: auto;
+}
+
+.insights-color-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.month-comparison {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 12px;
+  padding: 25px 0;
+}
+
+.month-comparison > div:not(.comparison-arrow) {
+  min-width: 0;
+}
+
+.month-comparison span {
+  display: block;
+  color: #858a9c;
+  font-size: 12px;
+}
+
+.month-comparison h2 {
+  margin: 9px 0 0;
+  font-size: 19px;
+  overflow-wrap: anywhere;
+}
+
+.comparison-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #6258d8;
+}
+
+.comparison-result {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 16px;
+  border-radius: 10px;
+  background: #f1f0ff;
+  color: #5146d8;
+  font-size: 13px;
+}
+
+.comparison-result span {
+  color: #65618e;
+}
+
+.unusual-panel,
+.suggestions-panel {
+  margin-bottom: 22px;
+}
+
+.insights-section-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.insights-section-heading > svg {
+  color: #6258d8;
+  flex-shrink: 0;
+}
+
+.unusual-list,
+.suggestions-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.unusual-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 15px;
+  border: 1px solid #f3dfc1;
+  border-radius: 10px;
+  background: #fffaf2;
+}
+
+.unusual-item div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.unusual-item span {
+  color: #858a9c;
+  font-size: 12px;
+}
+
+.unusual-item > strong {
+  white-space: nowrap;
+}
+
+.suggestion-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  padding: 15px;
+  border-radius: 10px;
+  background: #f5f4ff;
+}
+
+.suggestion-item > span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 27px;
+  height: 27px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  color: white;
+  background: #6258d8;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.suggestion-item p {
+  margin: 3px 0;
+  color: #4d5269;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.insights-empty {
+  padding: 25px 10px;
+  color: #9297a8;
+  text-align: center;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.insights-footer {
+  padding: 15px 0;
+  color: #9297a8;
+  font-size: 12px;
+  line-height: 1.6;
+  text-align: center;
+}
+
+.insights-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 70vh;
+  color: #6258d8;
+  text-align: center;
+}
+
+.insights-loading p {
+  color: #858a9c;
+}
+
+.insights-error {
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 25px;
+  border-radius: 12px;
+  background: white;
+  color: #b42318;
+  text-align: center;
+}
+
+.insights-error button {
+  margin: 15px auto 0;
+}
+
+@media (max-width: 1000px) {
+  .insights-stat-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 750px) {
+  .insights-page {
+    padding: 20px 4%;
+  }
+
+  .insights-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .insights-header-actions {
+    width: 100%;
+  }
+
+  .insights-content-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 450px) {
+  .insights-stat-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .insights-welcome {
+    align-items: flex-start;
+  }
+
+  .insights-welcome h2 {
+    font-size: 18px;
+  }
+
+  .month-comparison {
+    gap: 7px;
+  }
+
+  .month-comparison h2 {
+    font-size: 16px;
+  }
+}

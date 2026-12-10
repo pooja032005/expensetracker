@@ -1,0 +1,47 @@
+
+/* Application-wide base styles */
+
+#root {
+  min-height: 100vh;
+  width: 100%;
+}
+
+.app-layout {
+  min-height: 100vh;
+  background: var(--page-bg);
+  color: var(--text-main);
+}
+
+/* Shared powder-blue theme utilities */
+
+.primary-button {
+  background: #5799c1;
+  color: #ffffff;
+  border: none;
+  border-radius: 9px;
+  padding: 11px 20px;
+  font-weight: 700;
+  transition: 0.2s ease;
+}
+
+.primary-button:hover {
+  background: #397fa9;
+}
+
+.primary-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.secondary-button {
+  background: #e5f2fa;
+  color: #397fa9;
+  border: 1px solid #c9e1f0;
+  border-radius: 9px;
+  padding: 11px 20px;
+  font-weight: 700;
+}
+
+.secondary-button:hover {
+  background: #d5eaf7;
+}
